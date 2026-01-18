@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shanto Personal Website</title>
+<style>
+body { font-family: Arial; margin:0; background:#f2f2f2; }
+header { background:#1877f2; color:white; padding:20px; text-align:center; }
+section { padding:20px; }
+a { color:#1877f2; text-decoration:none; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Shanto Ahmed</h1>
+<p>Welcome to my personal website</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>আমি একজন student এবং আমি আমার কাজ এখানে শেয়ার করি।</p>
+
+<h2>My Facebook Page</h2>
+<a href="https://www.facebook.com/profile.php?id=61584867946160" target="_blank">Visit My Page</a>
+</section>
+
+</body>
+</html>
